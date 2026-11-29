@@ -6,7 +6,7 @@ This repository is used to distribute BNAYTIC Android release builds through Git
 
 ## Current published release
 
-<badge>v1.0.3</badge>
+**Version:** v1.0.3
 
 - **Release page:** [BNAYTIC v1.0.3](https://github.com/Alomary-Ali/bnaytic-relase/releases/tag/v1.0.3)
 - **Android package:** [Download bnaytic.apk](https://github.com/Alomary-Ali/bnaytic-relase/releases/download/v1.0.3/bnaytic.apk)
